@@ -4,3 +4,5 @@ virtualenvwrapper:
 yolk3k:
 - A CLI tool to look up all versions of the packages available from PyPI, ie. by running "yolk -V django"
 
+postgres DB name:
+deal_hunter_db
